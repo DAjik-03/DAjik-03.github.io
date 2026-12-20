@@ -273,8 +273,9 @@ export default function App() {
             <p className="section-label">Let&apos;s connect</p>
             <h2 id="contact-title">Looking for a thoughtful junior analyst?</h2>
             <p>
-              I am open to full-time reporting, BI, data quality, and data
-              analyst opportunities across New Zealand. No sponsorship required.
+              I’m looking for full-time roles in reporting, BI, data quality or
+              data analysis across Auckland, ideally in West Auckland near
+              Te Atatū Peninsula. No sponsorship required.
             </p>
           </div>
           <div className="contact-actions">

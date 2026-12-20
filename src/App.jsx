@@ -125,7 +125,7 @@ export default function App() {
       <main id="top">
         <section className="hero section" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow">Wellington, New Zealand · Open to opportunities</p>
+            <p className="eyebrow">Auckland, New Zealand · Open to opportunities</p>
             <h1 id="hero-title">
               I turn raw data into
               <span> clear, reliable reporting.</span>
@@ -295,7 +295,7 @@ export default function App() {
 
       <footer className="footer">
         <p>© 2026 Wonjik Kim</p>
-        <p>Graduate Reporting / Data Analyst · Wellington, New Zealand</p>
+        <p>Graduate Reporting / Data Analyst · Auckland, New Zealand</p>
       </footer>
     </div>
   )
